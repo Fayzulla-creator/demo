@@ -1,107 +1,205 @@
-<!doctype html>
+﻿<!doctype html>
 <html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Барбершоп</title>
+<title>Барбершоп, демо-сайт</title>
 <meta name="robots" content="noindex">
-<meta property="og:title" content="Сайт для вашего барбершопа">
-<meta property="og:description" content="Демо-версия: прайс, запись онлайн, заявки в Telegram.">
-<meta property="og:image" content="https://fayzulla-creator.github.io/demo/barber/assets/hero.jpg">
-<meta property="og:type" content="website">
+<meta property="og:title" content="Демо-сайт для вашего барбершопа">
+<meta property="og:description" content="Услуги с ценами, мастера, онлайн-запись и Telegram-бот, который принимает записи за вас.">
+<meta property="og:image" content="assets/c5.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Manrope:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+<div class="demo-bar">
+  <p><b>Демо-версия</b> сайта для <span data-f="name">вашего барбершопа</span>. Фото, цены и&nbsp;мастера здесь примерные.</p>
+  <a href="#full">Что будет в&nbsp;полной версии</a>
+</div>
+
+<header class="head">
+  <div class="head__top">
+    <a data-f="phone" href="#book">+7 (900) 000-00-00</a>
+    <span data-f="address">Ваш адрес</span>
+  </div>
+  <div class="head__main">
+    <a class="logo" href="#top" data-f="name">Барбершоп</a>
+    <nav class="nav">
+      <a href="#services">Услуги</a>
+      <a href="#masters">Мастера</a>
+      <a href="#bot">Запись в&nbsp;Telegram</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </div>
+</header>
+
+<main>
 <section class="hero" id="top">
-  <div class="hero__media"><img src="assets/hero.jpg" alt="Кресла барбершопа у кирпичной стены"></div>
-  <div class="hero__content">
-    <header class="nav rise" style="--d:300ms">
-      <a class="nav__logo" href="#top" data-f="name">Барбершоп</a>
-      <nav class="nav__links">
-        <a href="#price">Прайс</a>
-        <a href="#book">Запись</a>
-        <a href="#contacts">Контакты</a>
-      </nav>
-    </header>
-    <div class="hero__text">
-      <h1 class="rise" style="--d:900ms">Мужская стрижка<br>без&nbsp;спешки</h1>
-      <p class="hero__lead rise" style="--d:1040ms"><span data-f="address">Казань</span>. <span data-f="ratingline">Записывайтесь онлайн, без звонков.</span></p>
-      <div class="hero__cta rise" style="--d:1200ms">
-        <a class="btn btn--solid" href="#book"><span class="btn__fill"></span><span class="btn__label">Записаться на&nbsp;стрижку</span></a>
-        <span class="reassure">Подтвердим за&nbsp;10&nbsp;минут</span>
-      </div>
+  <img class="hero__bg" src="assets/hero.jpg" alt="" aria-hidden="true">
+  <figure class="hero__panel"><img src="assets/c5.jpg" alt="Барбер с ножницами"></figure>
+  <div class="hero__copy">
+    <h1 data-f="name">Барбершоп</h1>
+    <p class="hero__lead">Мужские стрижки, борода и&nbsp;бритьё опасной бритвой. Без спешки, у&nbsp;своего мастера.</p>
+    <p class="hero__meta"><span data-f="ratingline" hidden></span></p>
+    <div class="hero__cta">
+      <a class="btn" href="#services">Услуги и&nbsp;цены</a>
+      <a class="btn btn--fill" href="#book">Записаться</a>
     </div>
   </div>
 </section>
 
-<section class="price" id="price">
-  <div class="price__media" aria-hidden="true">
-    <img class="is-on" data-img="cut" src="assets/cut.jpg" alt="">
-    <img data-img="razor" src="assets/razor.jpg" alt="">
-    <img data-img="chair" src="assets/chair.jpg" alt="">
-    <img data-img="tools" src="assets/tools.jpg" alt="">
+<section class="about">
+  <div class="about__copy">
+    <h2>Мужской зал, где&nbsp;стригут как&nbsp;надо</h2>
+    <p>Здесь будет рассказ о&nbsp;вашем барбершопе: как давно работаете, чем отличаетесь, почему к&nbsp;вам возвращаются. Пишем вместе с&nbsp;вами, своими словами.</p>
+    <a class="btn" href="#masters">Наши мастера</a>
   </div>
-  <div class="price__list">
-    <h2 class="rise">Прайс</h2>
-    <p class="muted rise" style="--d:100ms">Цены примерные, на&nbsp;вашем сайте будут ваши.</p>
-    <ul>
-      <li class="rise" style="--d:150ms" data-show="cut"><span>Мужская стрижка</span><b>1&nbsp;500&nbsp;₽</b></li>
-      <li class="rise" style="--d:200ms" data-show="cut"><span>Стрижка машинкой</span><b>900&nbsp;₽</b></li>
-      <li class="rise" style="--d:250ms" data-show="razor"><span>Оформление бороды</span><b>900&nbsp;₽</b></li>
-      <li class="rise" style="--d:300ms" data-show="razor"><span>Королевское бритьё</span><b>1&nbsp;800&nbsp;₽</b></li>
-      <li class="rise" style="--d:350ms" data-show="chair"><span>Стрижка и&nbsp;борода</span><b>2&nbsp;200&nbsp;₽</b></li>
-      <li class="rise" style="--d:400ms" data-show="chair"><span>Детская стрижка</span><b>1&nbsp;100&nbsp;₽</b></li>
-      <li class="rise" style="--d:450ms" data-show="tools"><span>Камуфляж седины</span><b>1&nbsp;000&nbsp;₽</b></li>
+  <figure class="about__media"><img src="assets/c6.jpg" alt="Кожаное барберское кресло" loading="lazy"></figure>
+</section>
+
+<section class="services" id="services">
+  <h2>Услуги</h2>
+  <p class="sec-lead">Цены примерные, в&nbsp;полной версии будут ваши. Нажмите на&nbsp;услугу, чтобы записаться.</p>
+  <div class="cards">
+    <button class="card" data-service="Мужская стрижка"><img src="assets/cut.jpg" alt="" loading="lazy"><b>Мужская стрижка</b><span>1&nbsp;500&nbsp;₽</span></button>
+    <button class="card" data-service="Стрижка машинкой"><img src="assets/s2.jpg" alt="" loading="lazy"><b>Стрижка машинкой</b><span>900&nbsp;₽</span></button>
+    <button class="card" data-service="Оформление бороды"><img src="assets/s3.jpg" alt="" loading="lazy"><b>Оформление бороды</b><span>900&nbsp;₽</span></button>
+    <button class="card" data-service="Королевское бритьё"><img src="assets/s4.jpg" alt="" loading="lazy"><b>Королевское бритьё</b><span>1&nbsp;800&nbsp;₽</span></button>
+    <button class="card" data-service="Стрижка и борода"><img src="assets/razor.jpg" alt="" loading="lazy"><b>Стрижка и&nbsp;борода</b><span>2&nbsp;200&nbsp;₽</span></button>
+    <button class="card" data-service="Детская стрижка"><img src="assets/s6.jpg" alt="" loading="lazy"><b>Детская стрижка</b><span>1&nbsp;100&nbsp;₽</span></button>
+    <button class="card" data-service="Камуфляж седины"><img src="assets/s7.jpg" alt="" loading="lazy"><b>Камуфляж седины</b><span>1&nbsp;000&nbsp;₽</span></button>
+    <button class="card" data-service="Укладка"><img src="assets/g3.jpg" alt="" loading="lazy"><b>Укладка</b><span>600&nbsp;₽</span></button>
+  </div>
+  <a class="btn" href="#book">Записаться онлайн</a>
+</section>
+
+<section class="masters" id="masters">
+  <h2>Мастера</h2>
+  <p class="sec-lead">Здесь будут ваши мастера с&nbsp;фото и&nbsp;записью к&nbsp;каждому. Сейчас пример.</p>
+  <div class="masters__grid">
+    <figure class="master"><img src="assets/m3.jpg" alt="Барбер за работой" loading="lazy"><figcaption><b>Артём</b><span>фейды, классика</span></figcaption></figure>
+    <figure class="master"><img src="assets/c3.jpg" alt="Барбер стрижёт клиента" loading="lazy"><figcaption><b>Ильдар</b><span>бороды, бритьё</span></figcaption></figure>
+    <figure class="master"><img src="assets/c1.jpg" alt="Мастер стрижёт у зеркала" loading="lazy"><figcaption><b>Руслан</b><span>классические стрижки</span></figcaption></figure>
+  </div>
+</section>
+
+<section class="bot" id="bot">
+  <div class="phone" aria-label="Пример уведомления от бота">
+    <div class="phone__top"><span class="phone__ava">Б</span><span><b>Бот записи</b><small>бот</small></span></div>
+    <div class="phone__chat">
+      <p class="msg">Новая запись</p>
+      <p class="msg msg--card"><b data-f="name">Барбершоп</b><br>Клиент: Иван, +7&nbsp;9•• •••-••-12<br>Услуга: стрижка и&nbsp;борода<br>Мастер: Артём<br>Когда: завтра, 18:00</p>
+      <p class="msg">Клиенту отправлено напоминание за&nbsp;2&nbsp;часа.</p>
+    </div>
+    <p class="phone__cap">Так это выглядит у&nbsp;вас в&nbsp;Telegram</p>
+  </div>
+  <div class="bot__copy">
+    <h2>Записи принимает бот, а&nbsp;не&nbsp;администратор</h2>
+    <p>Клиент пишет в&nbsp;Telegram-бот салона, выбирает услугу, мастера и&nbsp;время. Бот сам записывает его и&nbsp;сразу присылает вам, кто записался.</p>
+    <ul class="ticks">
+      <li>Отвечает клиентам ночью и&nbsp;в&nbsp;выходные</li>
+      <li>Напоминает клиенту о&nbsp;записи за&nbsp;пару часов</li>
+      <li>Не&nbsp;даёт записать двоих на&nbsp;одно время</li>
     </ul>
   </div>
 </section>
 
-<section class="proof">
-  <div class="proof__item rise"><span class="proof__num" data-f="rating">4,9</span><span class="muted">рейтинг в&nbsp;2ГИС</span></div>
-  <div class="proof__item rise" style="--d:100ms"><span class="proof__num" data-f="reviews">120</span><span class="muted">отзывов гостей</span></div>
-  <div class="proof__item rise" style="--d:200ms"><span class="proof__num">45</span><span class="muted">минут на&nbsp;стрижку, без&nbsp;очереди</span></div>
+<section class="reviews" id="reviews">
+  <figure class="reviews__media"><img src="assets/p2.jpg" alt="Барбер-шест у входа" loading="lazy"></figure>
+  <div class="reviews__copy">
+    <h2>Что говорят клиенты</h2>
+    <div class="quotes" id="quotes">
+      <blockquote class="is-on">«Хожу сюда третий год. Стригут быстро и&nbsp;аккуратно, всегда можно записаться на&nbsp;вечер.»</blockquote>
+      <blockquote>«Сделали бороду так, что жена заметила с&nbsp;порога. Мастер объяснил, как ухаживать дома.»</blockquote>
+      <blockquote>«Записался через бота в&nbsp;час ночи, утром уже сидел в&nbsp;кресле. Удобно.»</blockquote>
+    </div>
+    <div class="dots" id="dots"><button aria-label="Отзыв 1" class="is-on"></button><button aria-label="Отзыв 2"></button><button aria-label="Отзыв 3"></button></div>
+    <p class="reviews__note">Пример. В&nbsp;полной версии будут ваши отзывы из&nbsp;2ГИС.</p>
+  </div>
+</section>
+
+<section class="full" id="full">
+  <h2>Это демо. Что будет в&nbsp;полной версии</h2>
+  <table class="full__table">
+    <thead><tr><th></th><th>Сейчас, в&nbsp;демо</th><th>В&nbsp;полной версии</th></tr></thead>
+    <tbody>
+      <tr><th>Фото</th><td>Со&nbsp;стока</td><td>Ваш зал и&nbsp;ваши работы</td></tr>
+      <tr><th>Цены</th><td>Примерные</td><td>Ваш прайс, легко менять</td></tr>
+      <tr><th>Мастера</th><td>Пример</td><td>Ваши мастера, запись к&nbsp;каждому</td></tr>
+      <tr><th>Отзывы</th><td>Пример</td><td>Настоящие отзывы из&nbsp;2ГИС</td></tr>
+      <tr><th>Запись</th><td>Форма без отправки</td><td>Онлайн-запись по&nbsp;свободному времени</td></tr>
+      <tr><th>Telegram-бот</th><td>Показан на&nbsp;картинке</td><td>Принимает записи и&nbsp;шлёт их&nbsp;вам</td></tr>
+      <tr><th>Адрес сайта</th><td>Временная ссылка</td><td>Свой домен, например <span data-f="domain">barbershop.ru</span></td></tr>
+    </tbody>
+  </table>
 </section>
 
 <section class="book" id="book">
-  <div class="book__head">
-    <h2 class="rise">Запись<br>за&nbsp;минуту</h2>
-    <p class="muted rise" style="--d:100ms">Выберите услугу и&nbsp;время. Мастер подтвердит запись в&nbsp;Telegram.</p>
+  <div class="book__copy">
+    <h2>Запись</h2>
+    <p class="sec-lead">Выберите время на&nbsp;сегодня или напишите своё. Мастер подтвердит в&nbsp;Telegram.</p>
+    <div class="slots" id="slots" aria-label="Свободное время на сегодня">
+      <button type="button" disabled>10:00</button>
+      <button type="button">11:30</button>
+      <button type="button" disabled>13:00</button>
+      <button type="button">15:00</button>
+      <button type="button">18:00</button>
+      <button type="button">19:30</button>
+    </div>
+    <p class="slots__legend">Зачёркнутое время уже занято</p>
   </div>
-  <form class="form rise" style="--d:150ms" id="form">
+  <form class="form" id="form">
     <label>Имя<input name="name" required autocomplete="given-name" placeholder="Как к вам обращаться"></label>
     <label>Телефон<input name="phone" required type="tel" autocomplete="tel" placeholder="+7"></label>
     <label>Услуга
-      <select name="service">
-        <option>Мужская стрижка</option><option>Стрижка машинкой</option><option>Оформление бороды</option>
-        <option>Королевское бритьё</option><option>Стрижка и борода</option><option>Детская стрижка</option>
+      <select name="service" id="service">
+        <option>Мужская стрижка</option><option>Стрижка машинкой</option><option>Оформление бороды</option><option>Королевское бритьё</option>
+        <option>Стрижка и борода</option><option>Детская стрижка</option><option>Камуфляж седины</option><option>Укладка</option>
       </select>
     </label>
-    <label>Когда удобно<input name="when" placeholder="Например, завтра после 18:00"></label>
+    <label>Время<input name="when" id="when" placeholder="Например, сегодня 18:00"></label>
     <div class="form__cta">
-      <button class="btn btn--solid" type="submit"><span class="btn__fill"></span><span class="btn__label">Отправить заявку мастеру</span></button>
+      <button class="btn btn--fill" type="submit">Записаться к&nbsp;мастеру</button>
       <span class="reassure">Без предоплаты</span>
     </div>
-    <p class="form__done" id="done" hidden>Это демо. На&nbsp;вашем сайте такая заявка сразу придёт вам в&nbsp;Telegram.</p>
+    <p class="form__done" id="done" hidden>Это демо, заявка никуда не ушла. В&nbsp;полной версии она сразу придёт вам и&nbsp;мастеру в&nbsp;Telegram.</p>
   </form>
 </section>
 
-<section class="contacts" id="contacts">
-  <h2 class="rise">Как нас найти</h2>
-  <div class="contacts__grid">
-    <div class="rise" style="--d:100ms"><span class="label">Адрес</span><p data-f="address">Казань</p></div>
-    <div class="rise" style="--d:150ms"><span class="label">Телефон</span><p><a data-f="phone" href="#book">Запись онлайн</a></p></div>
-    <div class="rise" style="--d:200ms"><span class="label">Часы работы</span><p data-f="hours">Ежедневно 10:00–21:00</p></div>
+<section class="cta">
+  <img class="cta__bg" src="assets/m3.jpg" alt="" aria-hidden="true" loading="lazy">
+  <div class="cta__copy">
+    <h2>Приходите в&nbsp;<span data-f="name">наш барбершоп</span></h2>
+    <p>Свободное время есть уже сегодня. Запишитесь за&nbsp;минуту, мастер подтвердит в&nbsp;Telegram.</p>
+    <a class="btn btn--fill" href="#book">Записаться</a>
   </div>
-  <a class="btn btn--line rise" style="--d:250ms" data-f="map" href="#contacts" target="_blank" rel="noopener"><span class="btn__fill"></span><span class="btn__label">Построить маршрут в&nbsp;2ГИС</span></a>
 </section>
+</main>
 
-<footer class="foot">
-  <p>Демо-версия сайта для <span data-f="name">вашего барбершопа</span>. Понравилось? Ответьте на&nbsp;сообщение в&nbsp;Telegram, доделаю под&nbsp;вас.</p>
+<footer class="foot" id="contacts">
+  <div class="foot__grid">
+    <a class="logo" href="#top" data-f="name">Барбершоп</a>
+    <div class="foot__item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg>
+      <div><b>Позвонить</b><a data-f="phone" href="#book">Ваш телефон</a></div>
+    </div>
+    <div class="foot__item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+      <div><b>Адрес</b><span data-f="address">Ваш адрес</span><a class="foot__link" data-f="map" href="#contacts" target="_blank" rel="noopener">Маршрут в&nbsp;2ГИС</a></div>
+    </div>
+    <div class="foot__item">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm1 10.4 3.2 3.2-1.4 1.4L11 13.2V6h2z"/></svg>
+      <div><b>Часы работы</b><span data-f="hours">Ежедневно 10:00–21:00</span></div>
+    </div>
+  </div>
+  <p class="foot__note">Это демо-версия сайта для <span data-f="name">вашего барбершопа</span>. Хотите такой сайт и&nbsp;бота для записи? Просто ответьте на&nbsp;сообщение в&nbsp;Telegram.</p>
 </footer>
+
+<a class="float-book" href="#book">Записаться</a>
 
 <script src="script.js"></script>
 </body>
