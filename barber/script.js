@@ -16,7 +16,10 @@
     const digits = phone.replace(/[^\d+]/g, "").replace(/^8(\d{10})$/, "+7$1");
     set("phone", el => { el.textContent = phone; el.href = "tel:" + digits; });
   }
+  const city = q.get("c") || "";
+  if (city && addr) set("address", el => el.textContent = nb(`${city}, ${addr}`));
   if (map && /^https:\/\/(www\.)?2gis\./.test(map)) set("map", el => el.href = map);
+  else if (name) set("map", el => el.href = `https://2gis.ru/search/${encodeURIComponent([name, city, addr].filter(Boolean).join(" "))}`);
 
   // вход блоков с размытием
   const io = new IntersectionObserver(es => es.forEach(e => {
