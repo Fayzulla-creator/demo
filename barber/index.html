@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Барбершоп</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400&family=Golos+Text:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<section class="hero" id="top">
+  <div class="hero__media"><img src="assets/hero.jpg" alt="Кресла барбершопа у кирпичной стены"></div>
+  <div class="hero__content">
+    <header class="nav rise" style="--d:300ms">
+      <a class="nav__logo" href="#top" data-f="name">Барбершоп</a>
+      <nav class="nav__links">
+        <a href="#price">Прайс</a>
+        <a href="#book">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </header>
+    <div class="hero__text">
+      <h1 class="rise" style="--d:900ms">Мужская стрижка<br>без&nbsp;спешки</h1>
+      <p class="hero__lead rise" style="--d:1040ms"><span data-f="address">Казань</span>. <span data-f="ratingline">Записывайтесь онлайн, без звонков.</span></p>
+      <div class="hero__cta rise" style="--d:1200ms">
+        <a class="btn btn--solid" href="#book"><span class="btn__fill"></span><span class="btn__label">Записаться на&nbsp;стрижку</span></a>
+        <span class="reassure">Подтвердим за&nbsp;10&nbsp;минут</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="price" id="price">
+  <div class="price__media" aria-hidden="true">
+    <img class="is-on" data-img="cut" src="assets/cut.jpg" alt="">
+    <img data-img="razor" src="assets/razor.jpg" alt="">
+    <img data-img="chair" src="assets/chair.jpg" alt="">
+    <img data-img="tools" src="assets/tools.jpg" alt="">
+  </div>
+  <div class="price__list">
+    <h2 class="rise">Прайс</h2>
+    <p class="muted rise" style="--d:100ms">Цены примерные, на&nbsp;вашем сайте будут ваши.</p>
+    <ul>
+      <li class="rise" style="--d:150ms" data-show="cut"><span>Мужская стрижка</span><b>1&nbsp;500&nbsp;₽</b></li>
+      <li class="rise" style="--d:200ms" data-show="cut"><span>Стрижка машинкой</span><b>900&nbsp;₽</b></li>
+      <li class="rise" style="--d:250ms" data-show="razor"><span>Оформление бороды</span><b>900&nbsp;₽</b></li>
+      <li class="rise" style="--d:300ms" data-show="razor"><span>Королевское бритьё</span><b>1&nbsp;800&nbsp;₽</b></li>
+      <li class="rise" style="--d:350ms" data-show="chair"><span>Стрижка и&nbsp;борода</span><b>2&nbsp;200&nbsp;₽</b></li>
+      <li class="rise" style="--d:400ms" data-show="chair"><span>Детская стрижка</span><b>1&nbsp;100&nbsp;₽</b></li>
+      <li class="rise" style="--d:450ms" data-show="tools"><span>Камуфляж седины</span><b>1&nbsp;000&nbsp;₽</b></li>
+    </ul>
+  </div>
+</section>
+
+<section class="proof">
+  <div class="proof__item rise"><span class="proof__num" data-f="rating">4,9</span><span class="muted">рейтинг в&nbsp;2ГИС</span></div>
+  <div class="proof__item rise" style="--d:100ms"><span class="proof__num" data-f="reviews">120</span><span class="muted">отзывов гостей</span></div>
+  <div class="proof__item rise" style="--d:200ms"><span class="proof__num">45</span><span class="muted">минут на&nbsp;стрижку, без&nbsp;очереди</span></div>
+</section>
+
+<section class="book" id="book">
+  <div class="book__head">
+    <h2 class="rise">Запись<br>за&nbsp;минуту</h2>
+    <p class="muted rise" style="--d:100ms">Выберите услугу и&nbsp;время. Мастер подтвердит запись в&nbsp;Telegram.</p>
+  </div>
+  <form class="form rise" style="--d:150ms" id="form">
+    <label>Имя<input name="name" required autocomplete="given-name" placeholder="Как к вам обращаться"></label>
+    <label>Телефон<input name="phone" required type="tel" autocomplete="tel" placeholder="+7"></label>
+    <label>Услуга
+      <select name="service">
+        <option>Мужская стрижка</option><option>Стрижка машинкой</option><option>Оформление бороды</option>
+        <option>Королевское бритьё</option><option>Стрижка и борода</option><option>Детская стрижка</option>
+      </select>
+    </label>
+    <label>Когда удобно<input name="when" placeholder="Например, завтра после 18:00"></label>
+    <div class="form__cta">
+      <button class="btn btn--solid" type="submit"><span class="btn__fill"></span><span class="btn__label">Отправить заявку мастеру</span></button>
+      <span class="reassure">Без предоплаты</span>
+    </div>
+    <p class="form__done" id="done" hidden>Это демо. На&nbsp;вашем сайте такая заявка сразу придёт вам в&nbsp;Telegram.</p>
+  </form>
+</section>
+
+<section class="contacts" id="contacts">
+  <h2 class="rise">Как нас найти</h2>
+  <div class="contacts__grid">
+    <div class="rise" style="--d:100ms"><span class="label">Адрес</span><p data-f="address">Казань</p></div>
+    <div class="rise" style="--d:150ms"><span class="label">Телефон</span><p><a data-f="phone" href="#book">Запись онлайн</a></p></div>
+    <div class="rise" style="--d:200ms"><span class="label">Часы работы</span><p data-f="hours">Ежедневно 10:00–21:00</p></div>
+  </div>
+  <a class="btn btn--line rise" style="--d:250ms" data-f="map" href="#contacts" target="_blank" rel="noopener"><span class="btn__fill"></span><span class="btn__label">Построить маршрут в&nbsp;2ГИС</span></a>
+</section>
+
+<footer class="foot">
+  <p>Демо-версия сайта для <span data-f="name">вашего барбершопа</span>. Понравилось? Ответьте на&nbsp;сообщение в&nbsp;Telegram, доделаю под&nbsp;вас.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
